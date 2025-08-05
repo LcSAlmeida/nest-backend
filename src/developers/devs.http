@@ -1,14 +1,26 @@
 ###List devs
-GET http://localhost:3000/developers
+GET http://localhost:3000/api/developers
 
 ###Get dev
-GET http://localhost:3000/developers/1
+GET http://localhost:3000/api/developers/MyyhWyhH94UJ5AKhH-KSr
 
 ###Create dev
-POST http://localhost:3000/developers
+POST http://localhost:3000/api/developers
+Content-Type: application/json
+
+{
+    "name": "Lucas",
+    "email": "lucas@test.com",
+    "dateOfBirth": "1994-01-01"
+}
 
 ###Update dev
-PATCH http://localhost:3000/developers
+PATCH http://localhost:3000/api/developers/LU_4FCKbVAKZ7dEwlICdT
+Content-Type: application/json
+
+{
+    "name": "Lucas Almeida"
+}
 
 ###Delete dev
-DELETE http://localhost:3000/developers
+DELETE http://localhost:3000/api/developers/MyyhWyhH94UJ5AKhH-KSr
