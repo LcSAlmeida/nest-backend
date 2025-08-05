@@ -1,0 +1,14 @@
+###List devs
+GET http://localhost:3000/developers
+
+###Get dev
+GET http://localhost:3000/developers/1
+
+###Create dev
+POST http://localhost:3000/developers
+
+###Update dev
+PATCH http://localhost:3000/developers
+
+###Delete dev
+DELETE http://localhost:3000/developers
